@@ -5,8 +5,6 @@ date: 2026-12-10
 tags: [analytics, ai, agents]
 ---
 
-*Block quotes are translated from my original course notes.*
-
 ## From question to decision
 
 > The value of analytics lies in the decisions it informs.
